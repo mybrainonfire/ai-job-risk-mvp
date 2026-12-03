@@ -2,7 +2,8 @@ import jobs from '../../../data/jobs.json';
 import { notFound } from 'next/navigation';
 
 export default function JobPage({ params }: { params: { slug: string } }) {
-  const job = (jobs as any)[params.slug];
+  const allJobs = jobs as Record<string, any>;
+  const job = allJobs[params.slug];
   if (!job) return notFound();
 
   return (
@@ -23,5 +24,5 @@ export default function JobPage({ params }: { params: { slug: string } }) {
 }
 
 export function generateStaticParams() {
-  return Object.keys(jobs).map(slug => ({ slug }));
+  return Object.keys(jobs as Record<string, any>).map(slug => ({ slug }));
 }
