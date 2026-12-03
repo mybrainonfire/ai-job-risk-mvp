@@ -1,0 +1,18 @@
+{
+  "software-developers": {
+    "title": "Software Developers",
+    "score": 74,
+    "tier": "High",
+    "top_exposed": ["Writing and maintaining code", "Debugging", "Unit tests and docs"],
+    "strengths": ["System design", "Requirements translation", "Incident ownership"],
+    "next_steps": ["Ship one feature with an AI coding agent and measure time saved", "Move toward architecture and security work", "Explore AI engineer or staff+ paths"]
+  },
+  "registered-nurses": {
+    "title": "Registered Nurses",
+    "score": 28,
+    "tier": "Moderate",
+    "top_exposed": ["Charting and documentation", "Patient education materials", "Scheduling and handoffs"],
+    "strengths": ["Hands-on assessment", "Reading deteriorating patients", "Family communication"],
+    "next_steps": ["Adopt ambient scribes for charting", "Pursue informatics or specialty credential", "Consider care coordination or educator roles"]
+  }
+}
