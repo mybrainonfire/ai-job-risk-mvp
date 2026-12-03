@@ -1,4 +1,4 @@
-import jobs from '../../../../data/jobs.json';
+import jobs from '../../../data/jobs.json';
 import { notFound } from 'next/navigation';
 
 type Job = {
