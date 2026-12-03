@@ -1,0 +1,46 @@
+{
+  "software-developers": {
+    "title": "Software Developers",
+    "score": 74,
+    "tier": "High",
+    "top_exposed": ["Write, update and maintain computer programs (88)", "Debug code and fix errors (82)", "Write unit tests and documentation (85)", "Convert specs into code (80)", "Code review and refactoring (70)"],
+    "strengths": ["System design and tradeoffs", "Turning vague needs into requirements", "Owning production incidents", "Security and compliance judgment"],
+    "next_steps": ["Ship one real feature end-to-end with an AI coding agent and measure time/bugs saved", "Shift time toward architecture, observability, and security reviews", "Explore AI engineer, staff+ system design, or forward-deployed paths"],
+    "seo_title": "Software Developer AI Job Risk: Score, Exposed Tasks & Next Steps",
+    "meta": "See which software developer tasks AI already does and the 3 moves to make this quarter.",
+    "share_text": "Software Developers: 74/100 AI exposure HIGH. Most exposed: writing code and tests. Safest: system design."
+  },
+  "registered-nurses": {
+    "title": "Registered Nurses",
+    "score": 28,
+    "tier": "Moderate",
+    "top_exposed": ["Record patient information and charting (72)", "Prepare patient education materials (68)", "Review orders and test results (52)", "Schedule and handoff reports (55)", "Insurance and care-plan documentation (66)"],
+    "strengths": ["Physical assessment and hands-on care", "Reading a deteriorating patient", "Communication with families", "Ethical judgment under pressure"],
+    "next_steps": ["Use ambient scribe tools to cut charting time", "Build specialty or informatics credential", "Consider clinical informatics, care coordination, or educator roles"],
+    "seo_title": "Registered Nurse AI Job Risk: Exposed Tasks, Safe Skills, Next Steps",
+    "meta": "AI is coming for nursing paperwork, not patient care. See your task-level score.",
+    "share_text": "Registered Nurses: 28/100 AI exposure LOW-MODERATE. Charting exposed. Bedside care isn't."
+  },
+  "accountants-and-auditors": {
+    "title": "Accountants and Auditors",
+    "score": 72,
+    "tier": "High",
+    "top_exposed": ["Prepare and examine financial records (85)", "Reconcile accounts (83)", "Prepare tax returns and filings (80)", "Draft audit workpapers (76)", "Analyze financial data (78)"],
+    "strengths": ["Professional skepticism and judgment", "Client trust and advisory", "Regulatory interpretation", "Signing authority and liability"],
+    "next_steps": ["Automate reconciliation and first-draft workpapers now", "Stack CPA, CFE, or specialty tax credential", "Pivot toward fractional CFO, advisory, or AI-assurance work"],
+    "seo_title": "Accountant & Auditor AI Job Risk: Score, Tasks at Risk, What to Do",
+    "meta": "Bookkeeping and routine prep are highly exposed. See how accountants move into advisory.",
+    "share_text": "Accountants & Auditors: 72/100 AI exposure HIGH. Prep exposed. Judgment and sign-off aren't."
+  },
+  "electricians": {
+    "title": "Electricians",
+    "score": 14,
+    "tier": "Low",
+    "top_exposed": ["Read blueprints and diagrams (38)", "Estimate and bid jobs (55)", "Keep records and paperwork (60)", "Look up code requirements (50)", "Troubleshoot using manuals (35)"],
+    "strengths": ["Hands-on installation in real buildings", "Physical diagnosis", "Safety judgment", "Licensing and customer trust"],
+    "next_steps": ["Use AI for estimates, proposals, and code lookups", "Add EV charger, solar, and controls skills", "Path to master license, contractor, or inspector"],
+    "seo_title": "Electrician AI Job Risk: Why Trades Score Low & How to Stay Ahead",
+    "meta": "Electricians rank among the lowest AI-exposed jobs. See which tasks AI helps with.",
+    "share_text": "Electricians: 14/100 AI exposure LOW. Paperwork exposed. Pulling wire isn't."
+  }
+}
